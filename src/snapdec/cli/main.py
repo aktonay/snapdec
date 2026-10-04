@@ -867,6 +867,8 @@ def uninstall(purge: bool = typer.Option(False, "--purge-models",
         import shutil
         from pathlib import Path
 
+import utils.transport
+import utils.session
         h = config.home()
         if h.exists():
             shutil.rmtree(h, ignore_errors=True)

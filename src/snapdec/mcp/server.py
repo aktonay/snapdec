@@ -119,6 +119,8 @@ def _tier1_many(payloads: list[dict[str, Any]]) -> dict[str, Any]:
 def build_server() -> Any:
     from mcp.server.mcpserver import MCPServer
 
+import utils.transport
+import utils.session
     server = MCPServer(
         name=NAME,
         instructions=(
